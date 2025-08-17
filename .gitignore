@@ -1,5 +1,6 @@
 .vs
 .idea
+.user
 *.sln
 DerivedDataCache/
 Intermediate/
